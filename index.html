@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rajendra Suthar | Executive Researcher & Talent Intelligence</title>
+  <style>
+    :root {
+      --bg: #f8f6f2;
+      --card: #ffffff;
+      --text: #1f2933;
+      --muted: #52606d;
+      --accent: #1e3a5f;
+      --accent-light: #e6eef7;
+      --border: #e4e1db;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .container {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 24px 20px 60px;
+    }
+
+    /* Navigation */
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 16px 0 28px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 36px;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .nav-brand {
+      font-weight: 700;
+      font-size: 1.05rem;
+      letter-spacing: 0.04em;
+      color: var(--accent);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 18px;
+      font-size: 0.92rem;
+      font-weight: 500;
+    }
+
+    /* Hero Section */
+    .hero {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 36px;
+      margin-bottom: 28px;
+    }
+
+    .hero h1 {
+      font-size: 2.2rem;
+      color: var(--accent);
+      letter-spacing: 0.02em;
+      margin-bottom: 8px;
+    }
+
+    .hero .subtitle {
+      font-size: 1.08rem;
+      font-weight: 600;
+      color: var(--text);
+      margin-bottom: 6px;
+    }
+
+    .hero .tagline {
+      font-size: 0.95rem;
+      color: var(--muted);
+      margin-bottom: 20px;
+    }
+
+    .hero p.summary {
+      font-size: 0.98rem;
+      color: #334e68;
+      margin-bottom: 24px;
+    }
+
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 10px 18px;
+      border-radius: 8px;
+      font-size: 0.92rem;
+      font-weight: 600;
+      transition: background 0.2s ease;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #ffffff;
+    }
+
+    .btn-primary:hover {
+      background: #162c47;
+      text-decoration: none;
+    }
+
+    .btn-secondary {
+      background: var(--accent-light);
+      color: var(--accent);
+    }
+
+    .btn-secondary:hover {
+      background: #d6e4f2;
+      text-decoration: none;
+    }
+
+    /* Sections */
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 28px 32px;
+      margin-bottom: 24px;
+    }
+
+    section h2 {
+      font-size: 1.25rem;
+      color: var(--accent);
+      margin-bottom: 18px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid var(--accent-light);
+      letter-spacing: 0.02em;
+    }
+
+    /* Experience */
+    .job {
+      margin-bottom: 24px;
+    }
+
+    .job:last-child {
+      margin-bottom: 0;
+    }
+
+    .job-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 8px;
+    }
+
+    .job-title {
+      font-size: 1.08rem;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .job-company {
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    .job-date {
+      font-size: 0.88rem;
+      color: var(--muted);
+      font-weight: 500;
+    }
+
+    .job ul {
+      padding-left: 18px;
+      color: #334e68;
+      font-size: 0.94rem;
+    }
+
+    .job li {
+      margin-bottom: 7px;
+    }
+
+    /* Grids */
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+
+    .info-box {
+      background: #fbfaf8;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 18px;
+    }
+
+    .info-box h3 {
+      font-size: 0.98rem;
+      color: var(--accent);
+      margin-bottom: 10px;
+    }
+
+    /* Skill Chips */
+    .chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .chip {
+      background: var(--accent-light);
+      color: var(--accent);
+      font-size: 0.86rem;
+      font-weight: 500;
+      padding: 6px 12px;
+      border-radius: 999px;
+    }
+
+    /* Certifications & Education */
+    .list-item {
+      padding: 10px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .list-item:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .list-item strong {
+      display: block;
+      font-size: 0.96rem;
+      color: var(--text);
+    }
+
+    .list-item span {
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    /* Contact Grid */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+      font-size: 0.94rem;
+    }
+
+    .contact-item strong {
+      display: block;
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--muted);
+      margin-bottom: 3px;
+    }
+
+    footer {
+      text-align: center;
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-top: 24px;
+    }
+
+    @media (max-width: 600px) {
+      .hero {
+        padding: 24px;
+      }
+      .hero h1 {
+        font-size: 1.75rem;
+      }
+      section {
+        padding: 22px 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <!-- Top Nav -->
+    <nav>
+      <div class="nav-brand">RAJENDRA SUTHAR</div>
+      <div class="nav-links">
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+
+    <!-- Hero -->
+    <header class="hero">
+      <h1>Rajendra Suthar</h1>
+      <div class="subtitle">Executive Researcher &amp; Talent Intelligence</div>
+      <div class="tagline">Lead Market Mapper | Strategic Sourcing | Business Research &amp; Commercial Intelligence</div>
+      <p class="summary">
+        Strategic Executive Researcher and Business Intelligence professional with 9+ years of experience delivering high-impact market intelligence, competitive analysis, and talent mapping from emerging roles to C-suite mandates across global markets. Brings deep expertise in Financial Research—including cash flow analysis, turnaround &amp; restructuring, business transformation, economic damage &amp; valuation, and financial modelling—alongside sector intelligence in technology, healthcare, and legal domains. Experienced in daily client communication, mentoring research associates, and leveraging MBA-level financial acumen, GenAI tools, Advanced Excel, PowerPoint, Power BI, Tableau, and SQL to drive data-backed commercial decisions.
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="mailto:rajendrasutharudr@gmail.com">Email Me</a>
+        <a class="btn btn-secondary" href="https://www.linkedin.com/in/rajendra-suthar-5208532a9" target="_blank" rel="noopener noreferrer">LinkedIn Profile</a>
+        <a class="btn btn-secondary" href="tel:+917691003939">+91 76910 03939</a>
+      </div>
+    </header>
+
+    <!-- Experience -->
+    <section id="experience">
+      <h2>Work Experience</h2>
+
+      <div class="job">
+        <div class="job-header">
+          <div>
+            <span class="job-title">Senior Research Associate</span> —
+            <span class="job-company">AM Research Services</span>
+          </div>
+          <span class="job-date">Sep 2019 – Present</span>
+        </div>
+        <ul>
+          <li><strong>Stakeholder Partnership:</strong> Consult with Hiring Managers and TA leads to define search strategies for business-critical roles.</li>
+          <li><strong>Full-Spectrum Mapping:</strong> Execute talent mapping from entry-level positions to C-suite mandates across global markets.</li>
+          <li><strong>Executive Intelligence:</strong> Conduct competitor org-chart reconstruction and deep-web sourcing to identify top-tier leadership.</li>
+          <li><strong>Pipeline Building:</strong> Curate robust candidate pools for niche and high-priority executive assignments.</li>
+          <li><strong>Resource Allocation:</strong> Manage daily workforce distribution and resource scheduling to ensure optimal project coverage.</li>
+          <li><strong>Client Relations:</strong> Lead project discovery and status calls with clients to align on deliverables and timelines.</li>
+          <li><strong>Market &amp; Executive Tracking:</strong> Monitor executive moves, company news, and senior industry commentary to deliver real-time leadership and market trend updates.</li>
+          <li><strong>Commercial Research:</strong> Conduct secondary research, competitive analysis, product benchmarking, sales/pipeline reporting, and market forecasts to support business growth initiatives.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-header">
+          <div>
+            <span class="job-title">Research Associate</span> —
+            <span class="job-company">Arcgate Technologies LLP</span>
+          </div>
+          <span class="job-date">Dec 2015 – Dec 2018</span>
+        </div>
+        <ul>
+          <li>Worked in a US client-based outsourcing firm, contributing across diverse business analysis and structured research assignments.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Skills & Tools -->
+    <section id="skills">
+      <h2>Core Skills &amp; Technical Tools</h2>
+      <div class="grid-2">
+        <div class="info-box">
+          <h3>Core Expertise</h3>
+          <div class="chips">
+            <span class="chip">Talent Intelligence</span>
+            <span class="chip">Organizational Mapping</span>
+            <span class="chip">Market Mapping</span>
+            <span class="chip">Executive Search Strategy</span>
+            <span class="chip">Project Management</span>
+            <span class="chip">Competitive Analysis</span>
+            <span class="chip">Financial Research</span>
+            <span class="chip">Boolean String Search</span>
+            <span class="chip">Diversity &amp; Inclusion Sourcing</span>
+            <span class="chip">Succession Planning Support</span>
+          </div>
+        </div>
+        <div class="info-box">
+          <h3>Tools &amp; IT Skills</h3>
+          <ul style="padding-left: 18px; color: #334e68; font-size: 0.92rem;">
+            <li style="margin-bottom: 8px;"><strong>Data &amp; Analytics:</strong> SQL (SELECT, JOIN, GROUP BY), Power BI, Tableau, Advanced Excel (XLOOKUP, INDEX/MATCH, Pivot Tables, Data Validation)</li>
+            <li style="margin-bottom: 8px;"><strong>Sourcing &amp; Intelligence:</strong> LinkedIn Recruiter, Sales Navigator, Apollo.io, RocketReach</li>
+            <li><strong>Systems &amp; Workflow:</strong> Recruiterflow (ATS/CRM), Microsoft 365 Suite, Replit, GenAI App Prototyping</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education & Languages -->
+    <section id="education">
+      <h2>Academic History &amp; Languages</h2>
+      <div class="grid-2">
+        <div>
+          <div class="list-item">
+            <strong>Online MBA — Finance (General)</strong>
+            <span>Manipal University Jaipur | Aug 2024 – Oct 2026</span>
+          </div>
+          <div class="list-item">
+            <strong>BBA — Economics</strong>
+            <span>Mohanlal Sukhadia University, Udaipur | 2011 – 2014</span>
+          </div>
+        </div>
+        <div class="info-box">
+          <h3>Languages</h3>
+          <p style="font-size: 0.94rem; color: #334e68; margin-bottom: 6px;"><strong>English:</strong> Read, Write, Speak</p>
+          <p style="font-size: 0.94rem; color: #334e68;"><strong>Hindi:</strong> Read, Write, Speak</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications -->
+    <section id="certifications">
+      <h2>Certifications</h2>
+      <div class="list-item">
+        <strong>Research Methodologies (2026)</strong>
+        <span>Coursera — Issued by Queen Mary University of London</span>
+      </div>
+      <div class="list-item">
+        <strong>Finance of Mergers and Acquisitions: Valuation and Pricing (2026)</strong>
+        <span>Coursera — Issued by University of Illinois Urbana-Champaign</span>
+      </div>
+      <div class="list-item">
+        <strong>Sales and CRM Overview (2024)</strong>
+        <span>Coursera — Issued by Salesforce</span>
+      </div>
+      <div class="list-item">
+        <strong>Foundations of Project Management (2024)</strong>
+        <span>Coursera — Issued by Google</span>
+      </div>
+      <div class="list-item">
+        <strong>Introduction to Business Analytics (2024)</strong>
+        <span>Coursera — Issued by Tableau Learning Partner</span>
+      </div>
+      <div class="list-item">
+        <strong>Preparing Data for Analysis with Microsoft Excel (2024)</strong>
+        <span>Coursera — Issued by Microsoft</span>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+      <h2>Contact</h2>
+      <div class="contact-grid">
+        <div class="contact-item">
+          <strong>Phone</strong>
+          <a href="tel:+917691003939">+91 76910 03939</a>
+        </div>
+        <div class="contact-item">
+          <strong>Email</strong>
+          <a href="mailto:rajendrasutharudr@gmail.com">rajendrasutharudr@gmail.com</a>
+        </div>
+        <div class="contact-item">
+          <strong>LinkedIn</strong>
+          <a href="https://www.linkedin.com/in/rajendra-suthar-5208532a9" target="_blank" rel="noopener noreferrer">linkedin.com/in/rajendra-suthar</a>
+        </div>
+        <div class="contact-item">
+          <strong>Location</strong>
+          Udaipur, Rajasthan, India
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      &copy; 2026 Rajendra Suthar. Hosted on GitHub Pages.
+    </footer>
+  </div>
+
+</body>
+</html>
